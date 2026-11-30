@@ -213,6 +213,7 @@ An exhaustive list can be found here:
 
 Databases and search engines:
 
+- ![Open-Source Software][OSS Icon] [AI Science Tracker](https://github.com/marcello-pichini/ai-science-tracker) - Open catalog of AI-enabled scientific discoveries, each linked to its original source with an evidence level; site at [aisciencetracker.org](https://aisciencetracker.org)
 - [arXiv](https://arxiv.org) - A free distribution service and an open-access archive
 - [bioRxiv](https://www.biorxiv.org) - The preprint server for biology
 - [Connected Papers](https://www.connectedpapers.com) - Explore connected papers in a visual graph
