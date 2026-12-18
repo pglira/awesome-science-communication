@@ -232,6 +232,7 @@ Publishing and archiving platforms:
 - [Buffer](https://buffer.com) - Social media scheduling and analytics platform
 - ![Open-Source Software][OSS Icon] [Mastodon](https://joinmastodon.org) [![GitHub stars](https://img.shields.io/github/stars/mastodon/mastodon.svg?style=social&label=Star&maxAge=2592000)](https://github.com/mastodon/mastodon) - Decentralized social network popular in academic communities (see scholar.social, fediscience.org)
 - [Bluesky](https://bsky.app) - Decentralized social network with a growing academic community
+- ![Open-Source Software][OSS Icon] [scicomm](https://github.com/pablosancheznunez/scicomm-py) [![GitHub stars](https://img.shields.io/github/stars/pablosancheznunez/scicomm-py.svg?style=social&label=Star&maxAge=2592000)](https://github.com/pablosancheznunez/scicomm-py) - Python package and web interface to study how research is shared on Bluesky, Mastodon, YouTube and in the news: reach, links to studies, exaggeration and who speaks
 - [The Conversation](https://theconversation.com) - Platform for academics to write articles for general audiences
 
 ## Fun
